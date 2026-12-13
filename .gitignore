@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment and secrets
+.venv/
+.env
+
+# Raw experiment output (commit summaries/plots only)
+results/raw/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
